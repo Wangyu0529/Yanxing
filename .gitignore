@@ -1,0 +1,21 @@
+# Local diary and nutrition photos
+我的餐照/
+历史记录.json
+*.jsonl
+
+# macOS and Xcode user state
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+
+# Local signing helpers and private notes
+续签燕行.command
+自签前检查.command
+使用与自签.md
+
+# Python / Node artifacts
+__pycache__/
+*.py[cod]
+node_modules/
+.pytest_cache/
